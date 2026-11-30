@@ -6,6 +6,76 @@
   },
   "hetek": [
     {
+      "kezdes": "2026-12-07",
+      "napok": [
+        {
+          "nap": "Hétfő",
+          "leves": "Gulyásleves",
+          "foetel": "Túrógombóc",
+          "ar": 2290
+        },
+        {
+          "nap": "Kedd",
+          "leves": "Zöldborsóleves",
+          "foetel": "Csirkemell sajtmártással, rizs",
+          "ar": 2290
+        },
+        {
+          "nap": "Szerda",
+          "leves": "Sütőtökkrémleves",
+          "foetel": "Pásztortarhonya",
+          "ar": 2290
+        },
+        {
+          "nap": "Csütörtök",
+          "leves": "Korhelyleves",
+          "foetel": "Rakott zöldbab",
+          "ar": 2290
+        },
+        {
+          "nap": "Péntek",
+          "leves": "Marhahúsleves",
+          "foetel": "Burgonyafőzelék, vagdalt",
+          "ar": 2290
+        }
+      ]
+    },
+    {
+      "kezdes": "2026-11-30",
+      "napok": [
+        {
+          "nap": "Hétfő",
+          "leves": "Tárkonyos raguleves",
+          "foetel": "Grízes tészta",
+          "ar": 2290
+        },
+        {
+          "nap": "Kedd",
+          "leves": "Zöldbableves",
+          "foetel": "Mexikói csirkecomb, rizs",
+          "ar": 2290
+        },
+        {
+          "nap": "Szerda",
+          "leves": "Zöldségleves",
+          "foetel": "Paradicsomos húsgombóc",
+          "ar": 2290
+        },
+        {
+          "nap": "Csütörtök",
+          "leves": "Sárgaborsó-krémleves",
+          "foetel": "Csirkemell Budapest módra",
+          "ar": 2290
+        },
+        {
+          "nap": "Péntek",
+          "leves": "Gombaleves",
+          "foetel": "Sertéspaprikás, galuska",
+          "ar": 2290
+        }
+      ]
+    },
+    {
       "kezdes": "2026-11-23",
       "napok": [
         {
