@@ -6,6 +6,72 @@
   },
   "hetek": [
     {
+      "kezdes": "2026-12-21",
+      "napok": [
+        {
+          "nap": "Hétfő",
+          "leves": "Tárkonyos raguleves",
+          "foetel": "Túróstészta",
+          "ar": 2290
+        },
+        {
+          "nap": "Kedd",
+          "leves": "Zellerkrémleves",
+          "foetel": "Csirkepaprikás, galuska",
+          "ar": 2290
+        },
+        {
+          "nap": "Szerda",
+          "leves": "Zöldségleves",
+          "foetel": "Milánói spagetti",
+          "ar": 2290
+        },
+        {
+          "nap": "Csütörtök",
+          "foetel": "Zárva"
+        },
+        {
+          "nap": "Péntek",
+          "foetel": "Zárva"
+        }
+      ]
+    },
+    {
+      "kezdes": "2026-12-14",
+      "napok": [
+        {
+          "nap": "Hétfő",
+          "leves": "Húsgombócos csorba",
+          "foetel": "Gránátos kocka",
+          "ar": 2290
+        },
+        {
+          "nap": "Kedd",
+          "leves": "Karfiolleves",
+          "foetel": "Stroganoff csirkemell, rizs",
+          "ar": 2290
+        },
+        {
+          "nap": "Szerda",
+          "leves": "Minestrone",
+          "foetel": "Húsgombóc kapormártással",
+          "ar": 2290
+        },
+        {
+          "nap": "Csütörtök",
+          "leves": "Burgonyaleves",
+          "foetel": "Bolognai spagetti",
+          "ar": 2290
+        },
+        {
+          "nap": "Péntek",
+          "leves": "Orjaleves",
+          "foetel": "Lencsefőzelék, sült kolbász",
+          "ar": 2290
+        }
+      ]
+    },
+    {
       "kezdes": "2026-12-07",
       "napok": [
         {
