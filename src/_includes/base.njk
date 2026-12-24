@@ -41,6 +41,17 @@
 
     {% include "reszek/fejlec.njk" %}
 
+    {# Közlemény-sáv (pl. szabadság, zárva tartás): a Beállítások „kozlemeny”
+       mezőjéből jön; az „ig” dátum után magától eltűnik. #}
+    {% if beallitasok.kozlemeny and beallitasok.kozlemeny.szoveg and (beallitasok.kozlemeny.ig | megErvenyes) %}
+      <aside class="border-b border-petrol-900 bg-petrol-800" role="status">
+        <div class="szakasz flex flex-wrap items-center justify-center gap-x-4 gap-y-2 py-3 text-center">
+          <p class="rounded-full bg-paradicsom-600 px-3 py-1 text-sm font-semibold uppercase tracking-[0.18em] text-white">Figyelem</p>
+          <p class="font-display text-lg font-bold text-white">{{ beallitasok.kozlemeny.szoveg }}</p>
+        </div>
+      </aside>
+    {% endif %}
+
     {# Akció-sáv: a Beállítások „akcio” mezőjéből jön; amíg a mező üres, a sáv
        el sem készül. A vörös a márka-szabály szerint csak accent — itt a jelvény. #}
     {% if beallitasok.akcio %}
