@@ -221,6 +221,13 @@ collections:
             required: false
             hint: >-
               Amíg üres, a „Rendelés Wolton” gombok nem jelennek meg az oldalon.
+          - name: kozlemeny
+            label: Közlemény-sáv (pl. zárva tartás)
+            widget: object
+            required: false
+            fields:
+              - { name: szoveg, label: Szöveg, widget: string, required: false, hint: 'Amíg üres, a sáv nem jelenik meg.' }
+              - { name: ig, label: Eddig a napig látszik (ezzel a nappal bezárólag), widget: datetime, time_format: false, date_format: 'YYYY-MM-DD', format: 'YYYY-MM-DD', required: false, hint: 'Utána a sáv magától eltűnik.' }
           - name: akcio
             label: Akció-sáv (minden oldal tetején)
             widget: string

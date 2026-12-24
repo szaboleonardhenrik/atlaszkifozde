@@ -220,6 +220,20 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("rendezettHetek", rendezettHetek);
 
   /**
+   * Igaz, ha a közlemény még érvényes: nincs „ig” dátuma, vagy a mai nap
+   * legfeljebb az „ig” napja. Build időben dől el – a napi ütemezett build
+   * miatt a lejárt közlemény magától eltűnik.
+   */
+  eleventyConfig.addFilter("megErvenyes", (ig) => {
+    if (!ig) return true;
+    const veg = datumbol(ig);
+    if (!veg) return true;
+    const ma = new Date();
+    ma.setHours(0, 0, 0, 0);
+    return ma <= veg;
+  });
+
+  /**
    * Az a hét, amelyikbe a mai nap beleesik; ha nincs ilyen, a legközelebbi
    * jövőbeli; ha az sincs, az utolsó ismert hét.
    *
